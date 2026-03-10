@@ -1,0 +1,43 @@
+body {
+    background-color: beige;
+    border: 3px solid #ddd;
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-family: "Urbanist", sans-serif;
+}
+header {
+    font-family: helvetica, sans-serif;
+}
+main {
+    background-color: white;
+    margin: 40px;
+    padding: 30px;
+    line-height: 1.4em;
+    width: 40em;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+}
+
+nav li {
+    list-style-type: none;
+    display: inline;
+    margin: 30px;
+}
+
+p {
+    padding: 10px;
+    text-align: left;
+}
+img {
+    float: left;
+    margin-right: 20px;
+    width: 300px;
+}
